@@ -31,9 +31,9 @@ const prajwal = {
   location: "Jamshedpur, Jharkhand, India",
   experience: {
     role: "Full Stack Developer Intern",
-    organization: "QOE Technologies & Services",
+    organization: "DTechAcademy",
     product: "SelloraAI",
-    duration: "May 2026 – June 2026",
+    duration: "May 2026 – July 2026",
   },
   development: ["Next.js", "React", "TypeScript", "MERN", "PERN", "Node.js Microservices"],
   aiEngineering: ["LangChain", "LangGraph", "Multi-Agent Systems", "RAG"],
@@ -44,7 +44,7 @@ const prajwal = {
 ```
 
 - 🎓 Final-year Computer Science student focused on **Full-Stack Development and AI Engineering**.
-- 💼 Completed a **Full Stack Developer Internship at QOE Technologies & Services**, contributing to SelloraAI as part of a two-member team.
+- 💼 Completed a **Full Stack Developer Internship at DTechAcademy**, contributing to SelloraAI as part of a two-member team.
 - 🤖 Built **CortexAI**, a multi-agent AI SaaS platform with 8 specialized agents, LangGraph orchestration, microservices, and a Qdrant-powered RAG pipeline.
 - 🛺 Built **Saarthi**, a full-stack ride-booking platform with multi-role workflows, real-time ride tracking, and payment integration.
 - ❄️ Collaborated on **WarmBridge** during **Winter Hacks 2026**, an AWS-powered winter-relief platform for blanket donation and delivery coordination.
@@ -56,16 +56,16 @@ I enjoy taking ideas from planning to implementation, learning through hands-on 
 
 ## 💼 Experience
 
-### Full Stack Developer Intern · QOE Technologies & Services
+### Full Stack Developer Intern · DTechAcademy
 
-**SelloraAI** · Remote · **May 2026 – June 2026**
+**SelloraAI** · Remote · **May 2026 – July 2026**
 
 Worked as part of a two-member internship team on full-stack commerce, administrative, and AI-powered analytics capabilities.
 
 - Developed application modules using **React.js, TypeScript, Node.js, and Express.js**.
 - Contributed to **Razorpay Checkout** integration with server-side payment-signature verification, order management, payment history, and partner payout tracking.
 - Collaborated on AI-powered partner analytics using **LangChain and Groq**, and an **Express.js API Gateway** routing requests across five independent microservices.
-- Worked on Docker-based containerization and deployment using **Amazon ECR and ECS**, including ALB, VPC, subnet, and security-group configuration; later contributed to migration to **Render and Vercel** and resolving API-routing and CORS issues.
+- Worked on Docker-based containerization and deployment using **Amazon ECR and ECS**, including ALB, VPC, subnet, and security-group configuration.
 
 ---
 
